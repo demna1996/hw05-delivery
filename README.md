@@ -1,5 +1,4 @@
 # hw05-delivery
-# hw05-delivery
 
 ## ტერმინალის შედეგი
 
