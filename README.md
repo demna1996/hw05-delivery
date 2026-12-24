@@ -19,3 +19,4 @@ Order total 15, distance 12 km, member: false - the delivery fee is 9.
 ## შეცდომა, რომელსაც წავაწყდი
 
 (შეავსე: შეცდომის ტიპი და როგორ გაასწორე)
+ReferenceError: isMembers is not defined. if-ში isMember-ის ნაცვლად isMembers ეწერა. სახელი isMember-ით გავასწორე და პროგრამა გაეშვა.
